@@ -1,0 +1,17 @@
+{
+  "keys": [
+    {
+      "kty": "EC",
+      "crv": "P-256",
+      "x": "UumGwMr4wcF8rZlr0Zvjr_-nXaQXAuoNEMfGsXIw7rM",
+      "y": "XR6jSpKjuR4jpfLfFBNnd2ivW5OzbSo6lMSKiwT4PKU",
+      "kid": "2026-07-04_bb9",
+      "use": "sig",
+      "alg": "ES256",
+      "aauth": {
+        "device": "macbook-air-4",
+        "created": "2026-07-04"
+      }
+    }
+  ]
+}

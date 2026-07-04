@@ -1,0 +1,6 @@
+{
+  "issuer": "https://jocrau.github.io",
+  "jwks_uri": "https://jocrau.github.io/.well-known/jwks.json",
+  "client_name": "Jochen Rau",
+  "logo_uri": "https://avatars.githubusercontent.com/u/249273?v=4"
+}
